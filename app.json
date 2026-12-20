@@ -4,12 +4,12 @@
   "htyf": {
     "type": "app",
     "entry": "./src/index.tsx",
-    "version": "0.0.67",
+    "version": "0.0.69",
     "name": "MusicFree",
     "appid": "plugin_music",
     "rotate": "portrait",
     "appUrlConfig": "https://raw.githubusercontent.com/htyf-mp-demos/demo/main/v2/plugin_music/latest/app.json",
-    "zipUrl": "https://raw.githubusercontent.com/htyf-mp-demos/demo/main/v2/plugin_music/latest/dist.dgz",
+    "zipUrl": "https://raw.githubusercontent.com/htyf-mp-demos/demo/main/v2/plugin_music/latest/dist.[PLATFORM].dgz",
     "projectname": "MusicFree"
   }
 }
