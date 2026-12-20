@@ -10,7 +10,7 @@
     "lint": "eslint .",
     "start": "react-native start",
     "test": "jest",
-    "postinstall": "patch-package"
+    "postinstall": "patch-package --patch-dir patch-package"
   },
   "dependencies": {
     "@boterop/react-native-background-timer": "2.7.1",
